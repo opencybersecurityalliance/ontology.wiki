@@ -4,7 +4,7 @@
 * [[FAQ]]
 
 **Documentation**
-* [Actions and Notifications (HTML-format)](https://opencybersecurityalliance.github.io/opendxl-ontology/) 
+* [Specification (HTML-format)](https://opencybersecurityalliance.github.io/opendxl-ontology/) 
 
 **Related Resources**
 * [OpenDXL.com](https://www.opendxl.com/)

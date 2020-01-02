@@ -4,4 +4,4 @@
 * [[FAQ]]
 
 **Documentation**
-* [HTML-format](https://opencybersecurityalliance.github.io/opendxl-ontology/) 
+* [Actions and Events (HTML-format)](https://opencybersecurityalliance.github.io/opendxl-ontology/) 

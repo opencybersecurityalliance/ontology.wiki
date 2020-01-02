@@ -9,4 +9,4 @@ The OpenDXL Ontology project is focused on the development of an open and intero
 * Documented using the [OpenDXL API Specification](https://github.com/opendxl/opendxl-api-specification) format
 * Offered under the [Apache 2.0 license](https://github.com/opencybersecurityalliance/opendxl-ontology/blob/master/LICENSE)
 
-_See the navigation bar on the right for detailed information regarding the OpenDXL Ontology.)_
+_See the navigation bar on the right for detailed information regarding the OpenDXL Ontology._

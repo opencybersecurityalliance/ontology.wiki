@@ -9,6 +9,7 @@
 **Related Resources**
 * [OpenDXL.com](https://www.opendxl.com/)
 * GitHub Repositories
+  * [OpenDXL API Specification](https://github.com/opendxl/opendxl-api-specification)
   * [OpenDXL Broker](https://github.com/opendxl/opendxl-broker)
   * [OpenDXL Python Client](https://github.com/opendxl/opendxl-client-python)
   * [OpenDXL Java Client](https://github.com/opendxl/opendxl-client-java)
